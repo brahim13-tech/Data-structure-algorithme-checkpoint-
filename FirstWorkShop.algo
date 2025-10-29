@@ -1,0 +1,71 @@
+ALGORITHM sum_of_numbers
+VAR
+    num1,num2,num3:INTEGER;
+    sum:INTEGER:=0
+  
+BEGIN
+    Read(num1);
+    Read(num2);
+    Read(num3);
+
+    sum:=num1+num2+num3;
+
+    Write(sum)
+
+
+END
+
+
+
+// ticket_price /// ticket price =20 // if age<=10 ticket = 4   // if age >10 && age<16 ticket 10 // si nn ticket=20 
+
+ALGORITHM ticket_price
+VAR
+    ticket:INTEGER:=20;
+    age:INTEGER;
+BEGIN
+    Read(age)
+    IF (age<=10) THEN
+        ticket:=4
+    IF (age>10 AND age<16) THEN
+        ticket:=10
+    ELSE
+        ticket:=20
+    END_IF    
+END
+
+
+// use For Loop to calculate the sum of numbers
+
+ALGORITHM sum_of_numbers
+VAR
+    i:INTEGER;
+    sum:INTEGER:=0
+    n:INTEGER;
+BEGIN
+    Read(n);
+
+    FOR i FROM 0 TO n STEP step  DO
+        sum:=sum+i
+    END_FOR
+    Write(sum)
+END
+
+//try to find how many times we can divide a number by 2
+                  
+        
+ALGORITHM Division_2
+  
+VAR
+    counter:INTEGER:=0;                 24/2   12/2   6/2    3/2
+    num:INTEGER;                         1      2      3        
+BEGIN
+    WHILE (num % 2=0) DO
+    counter:=counter+1;
+        num:=num/2
+    END_WHILE
+
+    Write(counter)
+
+END
+
